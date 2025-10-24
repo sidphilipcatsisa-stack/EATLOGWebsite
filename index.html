@@ -1,0 +1,147 @@
+<!DOCTYPE HTML>
+<html lang="en">
+
+<head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>EATLOG</title>
+        <link class="pic" rel="icon" href="images/logo.jpg">       
+        <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.4/css/all.css"/>
+        <link rel="stylesheet" href="style.css">
+        
+        <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script> 
+
+</head>
+<body>
+
+<!--- Navigation --->
+
+<nav>
+    <a href="index.html">
+        <img src="images/logo.jpg" alt=""></a>
+        <div class="navigation">
+              <ul>   
+                     <i id="menu-close" class="fas fa-times"></i>
+                     <li><a class="active" href="index.html">Home</a></li>
+                     <li><a href="about.html">About</a></li>
+                     <li><a href="foods.html">Foods</a></li>
+                     <li><a href="feedbacks.html">Feedbacks</a></li>
+                     <li><a href="contact.html">Contact</a></li>
+              </ul>
+              <img id="menu-btn" src="images/menu.png" alt="">
+         </div>
+</nav>
+
+<!---- Home ---->
+
+<section id="home">
+    <h2>“Kapag nag-crave ka ng tusok-tusok, EATLOG agad ang puntahan!”</h2>
+    <p>“Maligayang pagdating! Ihanda ang sarili sa isang masaya at nakakabusog na karanasan dito sa aming EATLOG community. Ang aming masisipag at magiliw na tagapagluto ay handang pagsilbihan ka. Tanggapin ang bawat pagkakataon para matikman ang sarap, at sulitin ang bawat sandali kasama namin!”</p>
+    <div class="btn">
+        <a class="blue" href="about.html">Learn More</a>
+        <a class="yellow" href="foods.html">Visit Foods</a>
+    </div>
+</section>
+
+ <!--- Features --->
+ 
+        <section id="features">
+        <h1>Ang EATLOG Advantage</h1>
+            <p class="intro">Sa EATLOG, hatid namin ang masarap, malinis, at abot-kayang pagkain—mula tapsilog hanggang kwek-kwek at penoy.</p>
+            <div class="fea-base">
+                
+              <div class="fea-box">
+                  <i class="fas fa-book-open"></i>
+                  <h3>Rules and Regulations</h3>
+                  <p>Pinapanatili namin ang kalinisan, maayos na pila, at respeto sa bawat customer para sa magandang kainan at serbisyo.</p>
+                </div>
+                <div class="fea-box">
+                    <i class="fas fa-user-check"></i>
+                  <h3>Privacy Policy</h3>
+                  <p>Anumang impormasyon na ibinabahagi mo (tulad ng delivery details o feedback) ay ligtas at ginagamit lang para sa serbisyo ng EATLOG.</p>
+                </div>
+                
+                <div class="fea-box">
+                    <i class="fas fa-chalkboard-teacher"></i>
+                  <h3>Food Quality</h3>
+                  <p>Laging fresh ang ingredients, malinis ang preparation, at siguradong masarap sa bawat order.</p>
+                </div> 
+            </div>
+        </section>
+
+<!-- Profiles -->
+
+<section id="experts">
+            <h1>Owners at Staff</h1>
+            <p>Sa EATLOG, nagsimula ang pangarap sa may-ari, pero buhay ito dahil sa sipag at puso ng mga staff.</p>
+            <div class="expert-box">
+                
+                <div class="profile">
+            <img src="images/titacynthia.jpg" alt="">
+            <h6>Ms. Cynthia Co</h6>
+            <p>Business Owner</p>
+            <div class="pro-links">
+                <a href="https://www.facebook.com/cynthia.co.599468" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://www.instagram.com/sirzechs.lucifer21/" target="_blank"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                
+                      <div class="profile">
+            <img src="images/titorobert.jpg" alt="">
+            <h6>Mr. Robert Co</h6>
+            <p>Business Co-Owner</p>
+            <div class="pro-links">
+                <a href="https://www.facebook.com/roberto.co.397950" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://www.instagram.com/" target="_blank"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                
+                      <div class="profile">
+            <img src="images/titaevelyn.jpg" alt="">
+            <h6>Ms. Evelyn Villareal</h6>
+            <p>Cashier</p>
+            <div class="pro-links">
+                <a href="https://www.facebook.com/evelyn.villareal.3762" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://www.instagram.com/" target="_blank"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                
+                      <div class="profile">
+            <img src="images/titonelson.jpg" alt="">
+            <h6>Mr. Nelson Villareal</h6>
+            <p>Cook</p>
+            <div class="pro-links">
+                <a href="https://www.facebook.com/nelson.villareal.90" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://www.instagram.com/leeelhyunjin/" target="_blank"><i class="fab fa-instagram"></i></a>    
+                    </div>
+                </div>
+            </div>
+        </section>
+
+<!-- Footer -->
+
+<footer>
+    
+    <div class="copyright">
+        <p>All Rights Reserved. EATLOG@2025</p>
+        <div class="pro-links">
+            <a href="https://www.facebook.com/profile.php?id=100063977034235" target="_blank"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" target=""><i class="fab fa-instagram"></i></a>
+        </div>
+    </div>   
+</footer>
+
+<script>
+    $('#menu-btn').click(function() {
+       $('nav .navigation ul').addClass('active')
+    });
+       
+    $('#menu-close').click(function() {
+        $('nav .navigation ul').removeClass('active')
+    });
+
+</script>
+
+</body>
+</html>
